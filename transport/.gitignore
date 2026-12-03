@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Local species data and calculations are not part of the package.
+/RMG-database/
+/Outputs/
+/generated*/
+*.xlsx
+*.xlsm
+*.out
+*.log
+*.csv
+.transport_species.csv
+.species_*.csv
